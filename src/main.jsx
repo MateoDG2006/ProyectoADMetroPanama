@@ -3,7 +3,6 @@ import { createRoot } from 'react-dom/client';
 import Inicio from './pages/Inicio.jsx';
 import Problema from './pages/Problema.jsx';
 import Propuesta from './pages/Propuesta.jsx';
-import Maqueta from './pages/Maqueta.jsx';
 import Beneficios from './pages/Beneficios.jsx';
 import './styles.css';
 import { flourishes, reveal, useAnime } from './anim.js';
@@ -12,7 +11,7 @@ const ROUTES = {
   '/': [Inicio, 'Inicio'],
   '/problema': [Problema, 'El problema'],
   '/propuesta': [Propuesta, 'La propuesta'],
-  '/maqueta': [Maqueta, 'Maqueta 3D'],
+  '/propuesta/mapa': [Propuesta, 'La propuesta'],
   '/beneficios': [Beneficios, 'Beneficios'],
 };
 
@@ -29,7 +28,7 @@ function App() {
   const [Page, title] = ROUTES[path] ?? ROUTES['/'];
   useEffect(() => { document.title = `${title} · Extensión Línea 1`; }, [title]);
   useAnime({ current: document.getElementById('root') }, (el) => { reveal(el); flourishes(el); }, [path]);
-  return <Page />;
+  return <Page key={path} playIntro={path !== '/propuesta/mapa'} />;
 }
 
 createRoot(document.getElementById('root')).render(

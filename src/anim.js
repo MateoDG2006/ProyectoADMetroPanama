@@ -7,7 +7,6 @@ const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Elementos que entran (suben + aparecen) al cargar la página o al llegar con el scroll.
 const REVEAL = [
   '.problema-title > *', '.stat', '.timeline h2', '.timeline li', '.problema-cta',
-  '.section-head > *', '.seg', '.viewer', '.zone-card',
   '.ben-hero-content > *', '.ben-card', '.ben-source', '.ben-quote', '.ben-about > *', '.ben-footer',
   '.hero > *', '.search', '.legend',
 ].join(',');

@@ -1,11 +1,9 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useRef, useState } from 'react';
 import Nav from '../Nav.jsx';
 import { animate, stagger } from 'animejs';
 import { reveal, useAnime } from '../anim.js';
 import GoogleIntro from '../GoogleIntro.jsx';
 const Mapa3D = lazy(() => import('../Mapa3D.jsx')); // Three.js solo se descarga en esta página
-
-const INTRO_MS = 3400;
 
 // lat/lng: OpenStreetMap (paradas de bus sobre la avenida / edificio de referencia).
 const STATIONS = [
@@ -39,25 +37,16 @@ const Icon = ({ d, size = 16, sw = 2.2 }) => (
   </svg>
 );
 
+const G3D = !!import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+
 export default function Propuesta({ playIntro = true }) {
-  const [stage, setStage] = useState(playIntro ? 'intro' : 'map');
+  const [stage, setStage] = useState(!playIntro ? 'map' : G3D ? 'intro' : 'relief');
   const [sel, setSel] = useState(null);
   const [chap, setChap] = useState(0);
   const [q, setQ] = useState('');
-  const [g3d, setG3d] = useState(!!import.meta.env.VITE_GOOGLE_MAPS_API_KEY);
   const [handoff, setHandoff] = useState(false); // Google se desvanece sobre el mapa 3D
-  const timer = useRef();
   const overlay = useRef();
   const panel = useRef();
-
-  const startIntro = (css = !g3d) => {
-    clearTimeout(timer.current);
-    if (css) timer.current = setTimeout(() => setStage('relief'), INTRO_MS);
-  };
-  useEffect(() => {
-    if (stage === 'intro') startIntro();
-    return () => clearTimeout(timer.current);
-  }, []);
 
   useAnime(overlay, reveal, [stage === 'map', sel === null]);
   useAnime(panel, (el) => animate(el.children, { opacity: [0, 1], x: [24, 0], duration: 600, delay: stagger(45), ease: 'outExpo' }), [sel]);
@@ -117,7 +106,7 @@ export default function Propuesta({ playIntro = true }) {
                 <span><i className="sw-l1" aria-hidden="true" />Línea 1</span>
                 <span><i className="sw-corr" aria-hidden="true" />Corredor propuesto</span>
                 <span><i className="sw-st" aria-hidden="true" />Estación propuesta</span>
-                <button type="button" className="pill" onClick={() => { setStage('intro'); setSel(null); startIntro(); }}>
+                <button type="button" className="pill" onClick={() => { setSel(null); setStage(G3D ? 'intro' : 'relief'); }}>
                   <Icon size={14} sw={2} d={['M3 12a9 9 0 1 0 3-6.7', 'M3 4v5h5']} />Ver intro de nuevo
                 </button>
               </div>
@@ -167,25 +156,12 @@ export default function Propuesta({ playIntro = true }) {
         </div>
       )}
 
-      {(stage === 'intro' || handoff) && g3d && (
-        <GoogleIntro stations={STATIONS} leaving={stage !== 'intro'} onDone={() => { setStage('relief'); setHandoff(true); setTimeout(() => setHandoff(false), 900); }} onFail={() => { setG3d(false); startIntro(true); }} />
-      )}
-
-      {stage === 'intro' && !g3d && (
-        <div className="intro">
-          <div className="world">
-            <img src="/world.svg" alt="Mapa del mundo acercándose a Panamá" />
-          </div>
-          <span className="pin" aria-hidden="true" />
-          <div className="captions">
-            <span className="cap1">Panamá</span>
-            <span className="cap2">Ciudad de Panamá · Vía Ricardo J. Alfaro</span>
-          </div>
-        </div>
+      {(stage === 'intro' || handoff) && G3D && (
+        <GoogleIntro stations={STATIONS} leaving={stage !== 'intro'} onDone={() => { setStage('relief'); setHandoff(true); setTimeout(() => setHandoff(false), 900); }} onFail={() => setStage('relief')} />
       )}
 
       {stage !== 'map' && (
-        <button type="button" className="skip" onClick={() => { clearTimeout(timer.current); setStage('map'); }}>Saltar intro</button>
+        <button type="button" className="skip" onClick={() => setStage('map')}>Saltar intro</button>
       )}
 
       <div className="nav-wrap"><Nav active="propuesta" look="inmersiva" /></div>

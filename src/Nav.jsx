@@ -20,7 +20,7 @@ export default function Nav({ active = 'inicio', look = 'solida' }) {
       <header className="nav nav-imm">
         <a href="#/" aria-label="Inicio" className="nav-logo">LOGO · PNG/SVG</a>
         {links}
-        <a href="#/maqueta" className="nav-cta">Maqueta 3D</a>
+        <a href="#/propuesta/mapa" className="nav-cta">Maqueta 3D</a>
       </header>
     );
   }
@@ -35,7 +35,7 @@ export default function Nav({ active = 'inicio', look = 'solida' }) {
         </span>
       </a>
       {links}
-      <a href="#/maqueta" className="nav-cta">
+      <a href="#/propuesta/mapa" className="nav-cta">
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z" /><path d="M12 22V12M21 7l-9 5-9-5" /></svg>
         Maqueta 3D
       </a>

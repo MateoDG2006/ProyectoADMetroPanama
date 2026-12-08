@@ -43,7 +43,7 @@ export default function Beneficios() {
           </div>
           <div className="ben-about-ctas">
             <a href="#/" className="btn btn-primary">Volver al inicio</a>
-            <a href="#/maqueta" className="btn btn-outline">Abrir la maqueta 3D</a>
+            <a href="#/propuesta/mapa" className="btn btn-outline">Abrir la maqueta 3D</a>
           </div>
         </section>
       </main>
