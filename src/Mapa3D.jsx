@@ -267,7 +267,7 @@ export default function Mapa3D({ stations, active, tour, focus, onTourEnd, rende
       cam.lookAt(look);
       controls.target.copy(look);
 
-      let queue = [], tw = null, isTour = false, shift = 0, shiftTo = 0;
+      let queue = [], tw = null, isTour = false;
       const start = (s) => { tw = { fov: FOV, ...s, fromFov: cam.fov, fromPos: cam.position.clone(), fromT: look.clone(), t0: performance.now() }; if (s.cap) setCap(s.cap); s.onStart?.(); };
 
       api.current = {
@@ -298,9 +298,9 @@ export default function Mapa3D({ stations, active, tour, focus, onTourEnd, rende
         },
         focus(i) {
           if (isTour) return;
-          shiftTo = i == null ? 0 : 0.17; // con el panel abierto, la estación queda a la izquierda
           queue = [];
-          start({ ...(i == null ? overview : { target: stPts[i], pos: orbit(stPts[i], 1400, 55, 20) }), ms: reduced ? 0 : 1600, hold: 0 });
+          const target = i == null ? center : stTops[i]; // el punto de la estación, al centro
+          start({ ...(i == null ? overview : { target, pos: orbit(target, 1400, 55, 20) }), ms: reduced ? 0 : 1600, hold: 0 });
         },
       };
       setMeta(m);
@@ -336,8 +336,6 @@ export default function Mapa3D({ stations, active, tour, focus, onTourEnd, rende
       const frame = (now) => {
         raf = requestAnimationFrame(frame);
         if (!activeRef.current) return; // durante la intro de Google solo se carga, no se dibuja
-        shift += (shiftTo - shift) * 0.08;
-        cam.setViewOffset(w, h, shift * w, 0, w, h);
         uGrow.value = growT0 == null ? -1e6 : (now - growT0) / 1000;
         if (tw) {
           controls.enabled = false;

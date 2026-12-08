@@ -18,7 +18,7 @@ export default function Nav({ active = 'inicio', look = 'solida' }) {
   if (look === 'inmersiva') {
     return (
       <header className="nav nav-imm">
-        <a href="#/" aria-label="Inicio" className="nav-logo">LOGO · PNG/SVG</a>
+        <a href="#/" aria-label="Inicio" className="nav-logo"><img src="/img/gobierno_logotema-01.png" alt="" /></a>
         {links}
         <a href="#/propuesta/mapa" className="nav-cta">Maqueta 3D</a>
       </header>
