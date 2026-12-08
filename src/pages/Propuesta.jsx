@@ -63,7 +63,7 @@ const Icon = ({ d, size = 16, sw = 2.2 }) => (
   </svg>
 );
 
-const G3D = !!import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+const G3D = !!import.meta.env.GOOGLE_MAPS_API_KEY;
 
 export default function Propuesta({ playIntro = true }) {
   const [stage, setStage] = useState(!playIntro ? 'map' : G3D ? 'intro' : 'relief');

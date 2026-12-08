@@ -3,7 +3,7 @@ import { animate } from 'animejs';
 import { circle } from './geo.js';
 
 // Intro 3D con Google Maps (Photorealistic 3D Tiles): globo → Panamá → ciudad → corredor. Luego sigue <Relief>.
-const KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+const KEY = import.meta.env.GOOGLE_MAPS_API_KEY;
 const CORRIDOR = { lat: 9.017, lng: -79.528 };
 
 let loading;

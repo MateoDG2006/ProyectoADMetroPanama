@@ -11,7 +11,7 @@ import { animate } from 'animejs';
 // edificios de OpenStreetMap que crecen desde el suelo, Línea 1 y corredor propuesto.
 // Datos locales en public/relief/ (scripts/bake-relief.py). Sin clave de Google usa public/relief/dark.jpg.
 // Se monta durante la intro (carga en segundo plano) y solo dibuja cuando active=true.
-const KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
+const KEY = import.meta.env.GOOGLE_MAPS_API_KEY;
 const VIEW = { lat: 9.012, lng: -79.522 };
 const HANDOFF = { lat: 9.017, lng: -79.528, range: 7000, tilt: 55, heading: 20 }; // = última cámara de GoogleIntro
 const FOV = 45, G_FOV = 34.5; // G_FOV: campo vertical de Map3DElement (medido); en el relevo se usa ese y luego vuelve a FOV
