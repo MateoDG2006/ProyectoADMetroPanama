@@ -1,4 +1,5 @@
 import Nav from '../Nav.jsx';
+import Footer from '../Footer.jsx';
 
 const Bus = ({ className }) => (
   <span className={`timeline-icon ${className}`}>
@@ -13,15 +14,16 @@ const STATS = [
 
 export default function Problema() {
   return (
+    <>
     <div className="problema">
-      <img src="/img/problema.jpg" alt="" className="problema-bg" />
+      <img src="/img/estaciones/aire-libre/paso-aereo.jpg" alt="" className="problema-bg" style={{ objectPosition: '60% 30%' }} />
       <div aria-hidden="true" className="fill problema-shade" />
       <div className="nav-wrap"><Nav active="problema" look="inmersiva" /></div>
       <main className="problema-main">
         <div className="problema-top">
           <section className="problema-title">
             <h1>La Vía Ricardo J. Alfaro todavía <span>NO TIENE METRO</span></h1>
-            <span className="caption-chip">Render 3D: tráfico bajo el viaducto del Metro</span>
+            <span className="caption-chip">Render 3D del equipo: el tren sobre el viaducto</span>
           </section>
           <div className="mosaic">
             <article className="stat stat-big">
@@ -74,5 +76,7 @@ export default function Problema() {
         </div>
       </main>
     </div>
+    <Footer />
+    </>
   );
 }

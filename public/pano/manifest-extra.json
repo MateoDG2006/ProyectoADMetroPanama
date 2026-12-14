@@ -1,0 +1,62 @@
+{
+  "interior": {
+    "label": "Interior del tren",
+    "start": "vagon",
+    "points": [
+      {
+        "id": "vagon",
+        "label": "Dentro del vagón",
+        "img": "/pano/interior/vagon.jpg",
+        "yaw0": 0,
+        "hotspots": []
+      }
+    ]
+  },
+  "san-miguelito": {
+    "label": "San Miguelito (Línea 1 · conexión con Línea 2)",
+    "start": "anden",
+    "points": [
+      {
+        "id": "anden",
+        "label": "Andén Línea 1",
+        "img": "/pano/san-miguelito/anden.jpg",
+        "yaw0": 0,
+        "hotspots": []
+      }
+    ]
+  },
+  "iglesia-del-carmen": {
+    "label": "Iglesia del Carmen (conexión con la extensión)",
+    "start": "anden",
+    "points": [
+      {
+        "id": "anden",
+        "label": "Andén de conexión",
+        "img": "/pano/iglesia-del-carmen/anden.jpg",
+        "yaw0": 70,
+        "hotspots": [
+          {
+            "to": "mezzanine",
+            "label": "Subir a la mezzanine",
+            "yaw": -30.6,
+            "pitch": 26.8
+          }
+        ]
+      },
+      {
+        "id": "mezzanine",
+        "label": "Mezzanine",
+        "img": "/pano/iglesia-del-carmen/mezzanine.jpg",
+        "yaw0": 0,
+        "hotspots": [
+          {
+            "to": "anden",
+            "label": "Bajar al andén",
+            "yaw": -66.7,
+            "pitch": -12.0
+          }
+        ]
+      }
+    ]
+  }
+}

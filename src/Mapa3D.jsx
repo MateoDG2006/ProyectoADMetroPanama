@@ -58,7 +58,7 @@ async function satTexture(s, z, x0, y0, nx, ny) {
   return t;
 }
 
-export default function Mapa3D({ stations, active, tour, focus, onTourEnd, renderStation }) {
+export default function Mapa3D({ stations, active, tour, focus, onTourEnd, renderStation, onTerminal }) {
   const host = useRef();
   const api = useRef();
   const activeRef = useRef(active);
@@ -389,7 +389,11 @@ export default function Mapa3D({ stations, active, tour, focus, onTourEnd, rende
         <div className="markers3d">
           {meta.line1Stops.map(([, , name], i) => (
             <div key={name} ref={(el) => (l1Els.current[i] = el)} className="marker3d">
-              <span className={SUB[name] ? 'l1-label l1-key' : 'l1-label'}>{name}{SUB[name] && <small>{SUB[name]}</small>}</span>
+              <span className={SUB[name] ? 'l1-label l1-key' : 'l1-label'}>{name}{SUB[name] && <small>{SUB[name]}</small>}
+                {SUB[name] && onTerminal && (
+                  <button type="button" className="l1-enter" onClick={() => onTerminal(name)} aria-label={`Ver la estación ${name} en 360°`}>Ver 360°</button>
+                )}
+              </span>
             </div>
           ))}
           {meta.roads.flatMap((rd) => rd.at.map((a) => rd)).map((rd, i) => (

@@ -1,0 +1,47 @@
+{
+  "aire-libre": [
+    {
+      "id": "frontal",
+      "label": "Frontal",
+      "img": "/img/estaciones/aire-libre/frontal.jpg",
+      "alt": "Vista frontal: el tren llega a la estación"
+    },
+    {
+      "id": "paso-aereo",
+      "label": "Paso aéreo",
+      "img": "/img/estaciones/aire-libre/paso-aereo.jpg",
+      "alt": "Vista aérea: el tren sobre el viaducto"
+    },
+    {
+      "id": "llegada",
+      "label": "Llegada",
+      "img": "/img/estaciones/aire-libre/llegada.jpg",
+      "alt": "Andén con el tren detenido"
+    }
+  ],
+  "subterranea": [
+    {
+      "id": "vestibulo",
+      "label": "Vestíbulo",
+      "img": "/img/estaciones/subterranea/vestibulo.jpg",
+      "alt": "Vestíbulo con los torniquetes de entrada"
+    },
+    {
+      "id": "mezzanine",
+      "label": "Mezzanine",
+      "img": "/img/estaciones/subterranea/mezzanine.jpg",
+      "alt": "Mezzanine sobre los andenes"
+    },
+    {
+      "id": "anden",
+      "label": "Andén",
+      "img": "/img/estaciones/subterranea/anden.jpg",
+      "alt": "Andén subterráneo con el tren detenido"
+    }
+  ],
+  "videos": {
+    "aire-libre": "/video/estacion-aire-libre.mp4",
+    "subterranea": "/video/estacion-subterranea.mp4"
+  },
+  "beneficios": "/img/render/beneficios.jpg"
+}

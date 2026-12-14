@@ -1,0 +1,37 @@
+{
+  "fps": 24,
+  "duracion_s": 10.542,
+  "tren_detenido_s": 6.5,
+  "puertas_empiezan_s": 7.0,
+  "puertas_abiertas_s": 9.5,
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "puertas": [
+    {
+      "vagon": 3,
+      "puerta": 2,
+      "x": 0.1229,
+      "y": 0.3723,
+      "w": 0.1073,
+      "h": 0.2494
+    },
+    {
+      "vagon": 3,
+      "puerta": 3,
+      "x": 0.4468,
+      "y": 0.3723,
+      "w": 0.1065,
+      "h": 0.2494
+    },
+    {
+      "vagon": 3,
+      "puerta": 4,
+      "x": 0.7694,
+      "y": 0.3723,
+      "w": 0.1081,
+      "h": 0.2494
+    }
+  ]
+}

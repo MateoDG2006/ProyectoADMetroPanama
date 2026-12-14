@@ -1,0 +1,268 @@
+{
+  "label": "Estación subterránea",
+  "model": "/model/subterranea.glb",
+  "bounds": [
+    [
+      -115.81,
+      -10.0,
+      18.17
+    ],
+    [
+      282.7,
+      33.62,
+      -22.47
+    ]
+  ],
+  "ground": false,
+  "layers": [
+    {
+      "id": "muros",
+      "label": "Muros, techo y túneles",
+      "hidden": true,
+      "nodes": [
+        "Cabecera1",
+        "Cabecera2",
+        "Cube.013",
+        "Cube.014",
+        "Cube.015",
+        "Cube.016",
+        "Cube.017",
+        "Cube.018",
+        "Losa del techo",
+        "Muro sur",
+        "MuroNorte",
+        "Tunel1",
+        "Tunel2"
+      ]
+    },
+    {
+      "id": "vestibulos",
+      "label": "Vestíbulos",
+      "hidden": false,
+      "nodes": [
+        "Baranda_Hueco",
+        "EscCentral_Este_Descanso",
+        "EscCentral_Este_Tramo1_abajo",
+        "EscCentral_Este_Tramo2_arriba",
+        "EscCentral_Oeste_Descanso",
+        "EscCentral_Oeste_Tramo1_abajo",
+        "EscCentral_Oeste_Tramo2_arriba",
+        "EscElec_Vest_Este_Norte_Parte1_abajo",
+        "EscElec_Vest_Este_Norte_Parte2_arriba",
+        "EscElec_Vest_Este_Norte_Pasamanos_ext",
+        "EscElec_Vest_Este_Norte_Pasamanos_int",
+        "EscElec_Vest_Este_Sur_Parte1_abajo",
+        "EscElec_Vest_Este_Sur_Parte2_arriba",
+        "EscElec_Vest_Este_Sur_Pasamanos_ext",
+        "EscElec_Vest_Este_Sur_Pasamanos_int",
+        "EscElec_Vest_Oeste_Norte_Parte1_abajo",
+        "EscElec_Vest_Oeste_Norte_Parte2_arriba",
+        "EscElec_Vest_Oeste_Norte_Pasamanos_ext",
+        "EscElec_Vest_Oeste_Norte_Pasamanos_int",
+        "EscElec_Vest_Oeste_Sur_Parte1_abajo",
+        "EscElec_Vest_Oeste_Sur_Parte2_arriba",
+        "EscElec_Vest_Oeste_Sur_Pasamanos_ext",
+        "EscElec_Vest_Oeste_Sur_Pasamanos_int",
+        "Gabinete_Extintor_Vest",
+        "Maquina_1",
+        "PosteEsc_Vest",
+        "Tablero_Avisos",
+        "Torniquete_Este_1_Brazos",
+        "Torniquete_Este_1_Cuerpo",
+        "Torniquete_Este_1_Validador",
+        "Torniquete_Este_2_Brazos",
+        "Torniquete_Este_2_Cuerpo",
+        "Torniquete_Este_2_Validador",
+        "Torniquete_Este_3_Brazos",
+        "Torniquete_Este_3_Cuerpo",
+        "Torniquete_Este_3_Validador",
+        "Torniquete_Este_4_Brazos",
+        "Torniquete_Este_4_Cuerpo",
+        "Torniquete_Este_4_Validador",
+        "Torniquete_Este_5_Brazos",
+        "Torniquete_Este_5_Cuerpo",
+        "Torniquete_Este_5_Validador",
+        "Torniquete_Oeste_1_Brazos",
+        "Torniquete_Oeste_1_Cuerpo",
+        "Torniquete_Oeste_1_Validador",
+        "Torniquete_Oeste_2_Brazos",
+        "Torniquete_Oeste_2_Cuerpo",
+        "Torniquete_Oeste_2_Validador",
+        "Torniquete_Oeste_3_Brazos",
+        "Torniquete_Oeste_3_Cuerpo",
+        "Torniquete_Oeste_3_Validador",
+        "Torniquete_Oeste_4_Brazos",
+        "Torniquete_Oeste_4_Cuerpo",
+        "Torniquete_Oeste_4_Validador",
+        "Torniquete_Oeste_5_Brazos",
+        "Torniquete_Oeste_5_Cuerpo",
+        "Torniquete_Oeste_5_Validador",
+        "Valla_Este_Norte",
+        "Valla_Este_Sur",
+        "Valla_Oeste_Norte",
+        "Valla_Oeste_Sur",
+        "Ventanilla",
+        "Vest_Este_Muro_Este",
+        "Vest_Este_Muro_Norte",
+        "Vest_Este_Muro_Oeste",
+        "Vest_Este_Muro_Sur",
+        "Vest_Este_PiezaTorniquete",
+        "Vest_Este_Piso",
+        "Vest_Este_Techo",
+        "Vest_Este_Valla_Norte",
+        "Vest_Este_Valla_Sur",
+        "Vest_Oeste_Muro_Este",
+        "Vest_Oeste_Muro_Norte",
+        "Vest_Oeste_Muro_Oeste",
+        "Vest_Oeste_Muro_Sur",
+        "Vest_Oeste_PiezaTorniquete",
+        "Vest_Oeste_Piso",
+        "Vest_Oeste_Techo",
+        "Vest_Oeste_Valla_Norte",
+        "Vest_Oeste_Valla_Sur"
+      ]
+    },
+    {
+      "id": "mezzanine",
+      "label": "Mezzanine",
+      "hidden": false,
+      "nodes": [
+        "Columna_Mezz_1",
+        "Columna_Mezz_2",
+        "Columna_Mezz_3",
+        "Columna_Mezz_4",
+        "EscElec_Anden_Este_Norte_Parte1_abajo",
+        "EscElec_Anden_Este_Norte_Parte2_arriba",
+        "EscElec_Anden_Este_Norte_Pasamanos_ext",
+        "EscElec_Anden_Este_Norte_Pasamanos_int",
+        "EscElec_Anden_Este_Sur_Parte1_abajo",
+        "EscElec_Anden_Este_Sur_Parte2_arriba",
+        "EscElec_Anden_Este_Sur_Pasamanos_ext",
+        "EscElec_Anden_Este_Sur_Pasamanos_int",
+        "EscElec_Anden_Oeste_Norte_Parte1_abajo",
+        "EscElec_Anden_Oeste_Norte_Parte2_arriba",
+        "EscElec_Anden_Oeste_Norte_Pasamanos_ext",
+        "EscElec_Anden_Oeste_Norte_Pasamanos_int",
+        "EscElec_Anden_Oeste_Sur_Parte1_abajo",
+        "EscElec_Anden_Oeste_Sur_Parte2_arriba",
+        "EscElec_Anden_Oeste_Sur_Pasamanos_ext",
+        "EscElec_Anden_Oeste_Sur_Pasamanos_int",
+        "EscFija_Anden_Este_Norte_Tramo1_abajo",
+        "EscFija_Anden_Este_Norte_Tramo2_arriba",
+        "EscFija_Anden_Este_Sur_Tramo1_abajo",
+        "EscFija_Anden_Este_Sur_Tramo2_arriba",
+        "EscFija_Anden_Oeste_Norte_Tramo1_abajo",
+        "EscFija_Anden_Oeste_Norte_Tramo2_arriba",
+        "EscFija_Anden_Oeste_Sur_Tramo1_abajo",
+        "EscFija_Anden_Oeste_Sur_Tramo2_arriba",
+        "Mezz_Baranda_01",
+        "Mezz_Baranda_02",
+        "Mezz_Baranda_03",
+        "Mezz_Baranda_04",
+        "Mezz_Baranda_05",
+        "Mezz_Losa",
+        "PosteEsc_Mezz",
+        "Postes_pie_EscElectricas"
+      ]
+    },
+    {
+      "id": "trenes",
+      "label": "Trenes",
+      "hidden": false,
+      "nodes": [
+        "Metro Tren",
+        "Metro Tren.001"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "label": "Andén",
+      "cut": 12.6
+    },
+    {
+      "label": "Mezzanine",
+      "cut": 23.7
+    },
+    {
+      "label": "Vestíbulos",
+      "cut": 32.0
+    },
+    {
+      "label": "Completa",
+      "cut": null
+    }
+  ],
+  "areas": [
+    {
+      "id": "vest-oeste",
+      "label": "Vestíbulo oeste",
+      "desc": "Acceso desde la calle, con torniquetes.",
+      "pos": [
+        24.061,
+        28.765,
+        -3.102
+      ]
+    },
+    {
+      "id": "vest-este",
+      "label": "Vestíbulo este",
+      "desc": "Segundo acceso, al otro extremo de la estación.",
+      "pos": [
+        142.844,
+        28.747,
+        -0.979
+      ]
+    },
+    {
+      "id": "esc-vest",
+      "label": "Escaleras al vestíbulo",
+      "desc": "Conectan la mezzanine con los vestíbulos.",
+      "pos": [
+        36.897,
+        28.488,
+        -2.041
+      ]
+    },
+    {
+      "id": "mezzanine",
+      "label": "Mezzanine",
+      "desc": "Nivel intermedio desde donde se baja a cada andén.",
+      "pos": [
+        83.421,
+        14.999,
+        -2.025
+      ]
+    },
+    {
+      "id": "esc-anden",
+      "label": "Escaleras al andén",
+      "desc": "Escaleras mecánicas y fijas entre la mezzanine y los andenes.",
+      "pos": [
+        54.522,
+        15.781,
+        -2.034
+      ]
+    },
+    {
+      "id": "anden",
+      "label": "Andén",
+      "desc": "Andenes a ambos lados de las vías.",
+      "pos": [
+        83.44,
+        5.0,
+        -2.15
+      ]
+    },
+    {
+      "id": "vias",
+      "label": "Vías y trenes",
+      "desc": "Túnel con una vía por sentido.",
+      "pos": [
+        99.033,
+        6.722,
+        5.094
+      ]
+    }
+  ]
+}

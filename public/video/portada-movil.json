@@ -1,0 +1,21 @@
+{
+  "fps": 24,
+  "duracion_s": 10.542,
+  "tren_detenido_s": 6.5,
+  "puertas_empiezan_s": 7.0,
+  "puertas_abiertas_s": 9.5,
+  "resolucion": [
+    1080,
+    1920
+  ],
+  "puertas": [
+    {
+      "vagon": 3,
+      "puerta": 3,
+      "x": 0.3346,
+      "y": 0.3743,
+      "w": 0.3311,
+      "h": 0.2455
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "label": "Estación elevada",
+  "model": "/model/aire-libre.glb",
+  "bounds": [
+    [
+      -50.867,
+      38.379,
+      27.9
+    ],
+    [
+      185.131,
+      70.672,
+      -45.485
+    ]
+  ],
+  "ground": true,
+  "layers": [
+    {
+      "id": "techo",
+      "label": "Techo",
+      "hidden": true,
+      "nodes": [
+        "Cables",
+        "Cube.207",
+        "Cube.213",
+        "Cube.220",
+        "Cube.221",
+        "Cube.222",
+        "Cube.223",
+        "Cube.224",
+        "Cube.225",
+        "Cube.226",
+        "Cube.227",
+        "Cube.228",
+        "Cube.229",
+        "Cube.230",
+        "Cube.231",
+        "Cube.232",
+        "Cube.233",
+        "Cylinder.004",
+        "Cylinder.005",
+        "Cylinder.006",
+        "Cylinder.007",
+        "Cylinder.008",
+        "Cylinder.009",
+        "Cylinder.010",
+        "Cylinder.011",
+        "Cylinder.012",
+        "Cylinder.013",
+        "Cylinder.014",
+        "Cylinder.015",
+        "Cylinder.016",
+        "Cylinder.017",
+        "Cylinder.018",
+        "Cylinder.019",
+        "Jaula_Techo",
+        "Jaula_Techo.001",
+        "Senal_02",
+        "Senal_02.001",
+        "Senal_02.002",
+        "Senal_02.003",
+        "Techo"
+      ]
+    },
+    {
+      "id": "trenes",
+      "label": "Trenes",
+      "hidden": false,
+      "nodes": [
+        "Metro Tren.004",
+        "Metro Tren.005"
+      ]
+    },
+    {
+      "id": "anden",
+      "label": "Nivel del andén",
+      "hidden": false,
+      "nodes": [
+        "Banda amarilla",
+        "Banda amarilla.001",
+        "Cube.202",
+        "Cube.204",
+        "Cube.205",
+        "Cube.206",
+        "Cube.209",
+        "Cube.210",
+        "Cube.211",
+        "Cube.212",
+        "Cube.214",
+        "Escaleras_02",
+        "Escaleras_04",
+        "Escaleras_06",
+        "Escaleras_08",
+        "Escaleras_Mec_02",
+        "Escaleras_Mec_04",
+        "Escaleras_Mec_06",
+        "Escaleras_Mec_08",
+        "Plataforma tren"
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "label": "Vestíbulo",
+      "cut": 49.8
+    },
+    {
+      "label": "Andén",
+      "cut": 56.5
+    },
+    {
+      "label": "Completa",
+      "cut": null
+    }
+  ],
+  "areas": [
+    {
+      "id": "entrada",
+      "label": "Entrada y torniquetes",
+      "desc": "Separan la zona libre de la zona paga; se pasa con la tarjeta del Metro.",
+      "pos": [
+        67.997,
+        42.642,
+        -0.554
+      ]
+    },
+    {
+      "id": "maquinas",
+      "label": "Recarga y cajeros",
+      "desc": "Máquinas de recarga de la tarjeta Metro/MetroBus y cajeros automáticos.",
+      "pos": [
+        55.612,
+        51.499,
+        3.125
+      ]
+    },
+    {
+      "id": "vestibulo",
+      "label": "Vestíbulo",
+      "desc": "Planta baja de la estación, a nivel de la calle.",
+      "pos": [
+        85.228,
+        40.484,
+        -2.104
+      ]
+    },
+    {
+      "id": "escaleras",
+      "label": "Escaleras al andén",
+      "desc": "Escaleras mecánicas y fijas en cuatro puntos de la estación.",
+      "pos": [
+        39.947,
+        53.392,
+        16.501
+      ]
+    },
+    {
+      "id": "anden",
+      "label": "Andén",
+      "desc": "Andenes laterales con banda amarilla de seguridad.",
+      "pos": [
+        85.23,
+        53.41,
+        -9.88
+      ]
+    },
+    {
+      "id": "vias",
+      "label": "Vías y tren",
+      "desc": "Dos vías sobre el viaducto, una por sentido.",
+      "pos": [
+        113.614,
+        57.228,
+        -7.511
+      ]
+    },
+    {
+      "id": "pantallas",
+      "label": "Pantallas de llegada",
+      "desc": "Muestran cuánto falta para el próximo tren.",
+      "pos": [
+        104.104,
+        52.511,
+        6.023
+      ]
+    },
+    {
+      "id": "techo",
+      "label": "Cubierta",
+      "desc": "Techo curvo que protege el andén del sol y la lluvia.",
+      "pos": [
+        85.2,
+        72.172,
+        -2.1
+      ]
+    }
+  ]
+}

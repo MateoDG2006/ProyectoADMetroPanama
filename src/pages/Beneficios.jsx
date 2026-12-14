@@ -1,5 +1,7 @@
 import { useState } from 'react';
+import { useFallback } from '../assets.js';
 import Nav from '../Nav.jsx';
+import Footer from '../Footer.jsx';
 
 const BENEFITS = [
   { title: 'Capacidad', fact: '15,000', text: 'Pasajeros por hora y sentido en la Línea 1 (diseño).', more: 'En un solo sentido mueve lo que hoy se reparte entre buses y autos sobre la Ricardo J. Alfaro.', icon: <><circle cx="9" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5" /></> },
@@ -31,11 +33,13 @@ function ProfilePhoto({ src, name }) {
 }
 
 export default function Beneficios() {
+  const [hero, heroMiss] = useFallback('/img/render/beneficios.jpg', '/img/beneficios.jpg');
+  const [team, teamMiss] = useFallback('/img/render/interior.jpg', '/img/recorrido-360.jpg');
   return (
     <div className="beneficios">
       <div className="nav-wrap"><Nav active="beneficios" look="inmersiva" /></div>
       <section className="ben-hero">
-        <img src="/img/beneficios.jpg" alt="Render 3D: el Metro cruza la ciudad al atardecer" />
+        <img src={hero} onError={heroMiss} alt="Render 3D: estación elevada de la extensión al atardecer" />
         <div aria-hidden="true" className="fill ben-hero-shade" />
         <div className="ben-hero-content">
           <h1>“Conectando personas, acercando oportunidades y <span>transformando la ciudad</span>”</h1>
@@ -59,7 +63,7 @@ export default function Beneficios() {
       </main>
 
       <section aria-labelledby="equipo" className="ben-team">
-        <img src="/img/recorrido-360.jpg" alt="" />
+        <img src={team} onError={teamMiss} alt="" />
         <div aria-hidden="true" className="fill ben-team-shade" />
         <div className="ben-team-inner">
           <div className="ben-team-head">
@@ -82,6 +86,18 @@ export default function Beneficios() {
           </ul>
         </div>
       </section>
+
+      <section aria-labelledby="cierre" className="ben-end">
+        <h2 id="cierre">Recorre la extensión por tu cuenta</h2>
+        <p>Entra a las cinco estaciones nuevas, mira los tours 360° y sigue el corredor de San Miguelito a Iglesia del Carmen.</p>
+        <div className="ben-end-actions">
+          <a href="#/propuesta/mapa" className="btn btn-primary">Abrir la maqueta 3D
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          <a href="#/" className="btn btn-outline">Volver al inicio</a>
+        </div>
+      </section>
+      <Footer />
     </div>
   );
 }

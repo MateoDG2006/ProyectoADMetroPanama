@@ -1,0 +1,130 @@
+{
+  "aire-libre": {
+    "label": "Estación elevada (al aire libre)",
+    "start": "vestibulo",
+    "points": [
+      {
+        "id": "vestibulo",
+        "label": "Vestíbulo · máquinas de recarga",
+        "img": "/pano/aire-libre/vestibulo.jpg",
+        "yaw0": 0.0,
+        "hotspots": [
+          {
+            "to": "hall",
+            "label": "Pasar los torniquetes",
+            "yaw": -16.6,
+            "pitch": 0.0
+          }
+        ]
+      },
+      {
+        "id": "hall",
+        "label": "Zona paga · escaleras al andén",
+        "img": "/pano/aire-libre/hall.jpg",
+        "yaw0": -3.3,
+        "hotspots": [
+          {
+            "to": "vestibulo",
+            "label": "Volver al vestíbulo",
+            "yaw": 163.4,
+            "pitch": 0.0
+          },
+          {
+            "to": "anden-este",
+            "label": "Subir al andén",
+            "yaw": -3.3,
+            "pitch": 1.9
+          }
+        ]
+      },
+      {
+        "id": "anden",
+        "label": "Andén",
+        "img": "/pano/aire-libre/anden.jpg",
+        "yaw0": 90.0,
+        "hotspots": [
+          {
+            "to": "anden-este",
+            "label": "Ir al extremo este",
+            "yaw": -1.0,
+            "pitch": 0.0
+          }
+        ]
+      },
+      {
+        "id": "anden-este",
+        "label": "Andén · extremo este",
+        "img": "/pano/aire-libre/anden-este.jpg",
+        "yaw0": 172.3,
+        "hotspots": [
+          {
+            "to": "hall",
+            "label": "Bajar a la zona paga",
+            "yaw": -14.4,
+            "pitch": -5.0
+          },
+          {
+            "to": "anden",
+            "label": "Caminar por el andén",
+            "yaw": 179.0,
+            "pitch": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "subterranea": {
+    "label": "Estación subterránea",
+    "start": "vestibulo",
+    "points": [
+      {
+        "id": "vestibulo",
+        "label": "Vestíbulo · torniquetes",
+        "img": "/pano/subterranea/vestibulo.jpg",
+        "yaw0": 0.0,
+        "hotspots": [
+          {
+            "to": "mezzanine",
+            "label": "Bajar a la mezzanine",
+            "yaw": 4.6,
+            "pitch": -8.2
+          }
+        ]
+      },
+      {
+        "id": "mezzanine",
+        "label": "Mezzanine",
+        "img": "/pano/subterranea/mezzanine.jpg",
+        "yaw0": 179.9,
+        "hotspots": [
+          {
+            "to": "vestibulo",
+            "label": "Subir al vestíbulo",
+            "yaw": 179.9,
+            "pitch": -2.2
+          },
+          {
+            "to": "anden",
+            "label": "Bajar al andén",
+            "yaw": -111.6,
+            "pitch": -4.5
+          }
+        ]
+      },
+      {
+        "id": "anden",
+        "label": "Andén",
+        "img": "/pano/subterranea/anden.jpg",
+        "yaw0": -90.0,
+        "hotspots": [
+          {
+            "to": "mezzanine",
+            "label": "Subir a la mezzanine",
+            "yaw": 172.3,
+            "pitch": -2.4
+          }
+        ]
+      }
+    ]
+  }
+}
